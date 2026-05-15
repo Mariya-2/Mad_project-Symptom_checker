@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SymptomCheckerApp</string>
+    <string name="doctor_recommendation">View Doctor Recommendation</string>
+</resources>

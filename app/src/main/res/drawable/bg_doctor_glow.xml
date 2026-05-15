@@ -1,0 +1,20 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Outer Glow -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#2200FF99"/>
+        </shape>
+    </item>
+
+    <!-- Main Circle -->
+    <item android:inset="8dp">
+        <shape android:shape="oval">
+            <gradient
+                android:startColor="#00FF99"
+                android:endColor="#00CC77"
+                android:angle="270"/>
+        </shape>
+    </item>
+
+</layer-list>

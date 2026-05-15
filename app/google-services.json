@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "279613977603",
+    "firebase_url": "https://symptomcheckerapp-1d2a7-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "symptomcheckerapp-1d2a7",
+    "storage_bucket": "symptomcheckerapp-1d2a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279613977603:android:c54cab8f27a3cf0f064a36",
+        "android_client_info": {
+          "package_name": "com.example.symptomcheckerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0GggnPUZ1E6A5PA_uyYUOS3VOl8Z2EpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

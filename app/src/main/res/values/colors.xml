@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Premium Dark Aesthetic -->
+    <color name="bg_charcoal_dark">#121418</color>
+    <color name="bg_charcoal_light">#1A1D24</color>
+    <color name="glass_bg_color">#1AFFFFFF</color>
+    <color name="glass_stroke">#3300FF99</color>
+    
+    <!-- Neon Emerald Highlights -->
+    <color name="neon_emerald">#00FF99</color>
+    <color name="neon_emerald_dim">#3300FF99</color>
+    <color name="neon_emerald_glow">#6600FF99</color>
+    <color name="neon_emerald_dark">#00CC7A</color>
+    
+    <color name="text_white_primary">#FFFFFF</color>
+    <color name="text_white_secondary">#B3FFFFFF</color>
+    
+    <!-- Risk Colors -->
+    <color name="risk_low">#4CAF50</color>
+    <color name="risk_medium">#FF9800</color>
+    <color name="risk_high">#F44336</color>
+</resources>

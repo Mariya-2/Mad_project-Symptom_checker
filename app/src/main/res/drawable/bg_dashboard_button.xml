@@ -1,0 +1,25 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Pressed State -->
+    <item android:state_pressed="true">
+        <shape>
+            <gradient
+                android:startColor="#00CC77"
+                android:endColor="#009966"
+                android:angle="270"/>
+            <corners android:radius="30dp"/>
+        </shape>
+    </item>
+
+    <!-- Default -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#00FF99"
+                android:endColor="#00CC77"
+                android:angle="270"/>
+            <corners android:radius="30dp"/>
+        </shape>
+    </item>
+
+</selector>

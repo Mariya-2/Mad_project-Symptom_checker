@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SymptomCheckerApp" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/neon_emerald</item>
+        <item name="colorOnPrimary">@color/bg_charcoal_dark</item>
+        <item name="colorPrimaryContainer">@color/neon_emerald_dim</item>
+        <item name="colorOnPrimaryContainer">@color/neon_emerald</item>
+        <item name="colorSecondary">@color/neon_emerald</item>
+        <item name="colorOnSecondary">@color/bg_charcoal_dark</item>
+        <item name="colorError">#FF5252</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:colorBackground">@color/bg_charcoal_dark</item>
+        <item name="colorOnBackground">@color/text_white_primary</item>
+        <item name="colorSurface">@color/bg_charcoal_light</item>
+        <item name="colorOnSurface">@color/text_white_primary</item>
+        
+        <!-- Font -->
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">@color/bg_charcoal_dark</item>
+    </style>
+
+    <style name="Theme.SymptomCheckerApp" parent="Base.Theme.SymptomCheckerApp" />
+
+    <style name="NeonTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/neon_emerald</item>
+        <item name="hintTextColor">@color/neon_emerald</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxBackgroundColor">@color/glass_bg_color</item>
+        <item name="boxStrokeWidth">1dp</item>
+    </style>
+</resources>
